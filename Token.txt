@@ -1,0 +1,42 @@
+{
+    "success": true,
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NzIxZWQ1N2JiY2VlMzlhY2Y1MjUzOCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY5MDg3MjA0LCJleHAiOjE3Njk2OTIwMDR9.AatJL4QMcExrDYzc0l-1dSmxHuMxlM2tCQ3pihaCuqE",
+    "user": {
+        "id": "69721ed57bbcee39acf52538",
+        "name": "Admin",
+        "email": "admin@classycrafth.com",
+        "role": "user"
+    }
+}
+
+
+
+
+{
+    "success": true,
+    "message": "Category created",
+    "category": {
+        "name": "Text",
+        "image": "uploads\\1769087853591-746987062.jpg",
+        "isActive": true,
+        "_id": "6972236df95c3cd460c3c104",
+        "createdAt": "2026-01-22T13:17:33.629Z",
+        "updatedAt": "2026-01-22T13:17:33.629Z",
+        "__v": 0
+    }
+}
+
+
+
+{
+    "success": true,
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NzIxZWQ1N2JiY2VlMzlhY2Y1MjUzOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc2OTA5Mjk0MSwiZXhwIjoxNzY5Njk3NzQxfQ.vnke2xVh0wQlnZPy1nD6pH7JCbypsWsnvpVihkrrAu0",
+    "user": {
+        "id": "69721ed57bbcee39acf52538",
+        "name": "Admin",
+        "email": "admin@classycrafth.com",
+        "role": "admin"
+    }
+}
